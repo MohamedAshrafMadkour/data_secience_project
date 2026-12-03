@@ -1,0 +1,31 @@
+api="https://api.worldbank.org/v2/country/all/indicator/EN.ATM.PM25.MC.M3?date=2000:2015&format=json&per_page=20000"
+csv="data\life_expectancy_data.csv"
+
+-------------------------- first source -------------------------------------
+Life Expectancy Data.csv
+Source 1
+ده الملف الأساسي اللي حملته من Kaggle، وبيحتوي على بيانات منظمة عن متوسط العمر المتوقع والعوامل المرتبطة بيه.
+أهم الأعمدة:
+- Country: الدولة.
+- Year: السنة.
+- Life expectancy: متوسط العمر المتوقع.
+- GDP: الناتج المحلي الإجمالي.
+- Schooling: مدة التعليم.
+- Adult Mortality: معدل وفيات البالغين.
+- Total expenditure: الإنفاق الصحي.
+- BMI: مؤشر كتلة الجسم.
+- Status: حالة الدولة (Developed / Developing).
+-------------------------- second source -------------------------------------
+EN.ATM.PM25.MC.M3.json
+Source 2 - Raw
+البيانات الأصلية اللي سحبتها من World Bank API لمؤشر تلوث الهواء PM2.5.
+بتحتوي على:
+- معلومات عن الصفحات وعدد السجلات (Metadata).
+- بيانات الدول.
+- السنوات من 2000 إلى 2015.
+- قيمة مؤشر التلوث لكل دولة وسنة.
+------------------------- third source ----------------------------------------
+SP.URB.TOTL.IN.ZS.json
+Source 3 - Raw
+البيانات الأصلية لمؤشر التحضر Urbanization من World Bank.
+بتحتوي على بيانات نسبة السكان الذين يعيشون في المناطق الحضرية لكل دولة وسنة.
